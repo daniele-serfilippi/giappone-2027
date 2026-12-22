@@ -28,7 +28,7 @@ Mappe Google e siti esterni richiedono Internet. Dopo una modifica al sito, riap
 
 ## Personalizza
 
-Modifica `index.html` in un editor di testo o nell’editor GitHub. I contenuti del viaggio sono nel markup HTML: cerca i titoli dei giorni, degli hotel o dei piatti. Le fotografie sono file locali con licenza libera: `img/nome.jpg` è la versione ingrandita, `img/thumb/nome.jpg` la miniatura. Per sostituirne una, cambia entrambi i file e aggiorna autore e licenza in `data-credit` e in “Crediti fotografici”, che vanno mantenuti. I voti delle specialità sono soggettivi; il filtro Must try considera punteggi da 9 in su. Modificare i voti richiede anche aggiornare i dati `foods` nello script.
+Modifica `index.html` in un editor di testo o nell’editor GitHub. I contenuti del viaggio sono nel markup HTML: cerca i titoli dei giorni, degli hotel o dei piatti. Le fotografie sono file locali con licenza libera: `img/nome.jpg` è la versione ingrandita, `img/thumb/nome.jpg` la miniatura. Per sostituirne una, cambia entrambi i file e aggiorna autore e licenza in `data-credit`, pagina originale in `data-source` e link alla licenza in `data-license`: compaiono nella foto ingrandita e vanno mantenuti. I voti delle specialità sono soggettivi; il filtro Must try considera punteggi da 9 in su. Modificare i voti richiede anche aggiornare i dati `foods` nello script.
 
 ## Privacy e verifiche
 
